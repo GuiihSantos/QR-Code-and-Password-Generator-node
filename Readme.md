@@ -19,3 +19,6 @@ O `index.js` atua como o orquestrador principal, chamando as funções apropriad
 
 - **Para gerar um QR Code:** Selecione a opção correspondente e siga as instruções para fornecer a URL/texto.
 - **Para criar uma senha:** Selecione a opção de senha.
+
+<img width="50%" height="594" alt="Image" src="https://github.com/user-attachments/assets/7cae3546-1d33-44fa-af0f-b388737f8451" />
+<img width="50%" height="78" alt="Image" src="https://github.com/user-attachments/assets/76c18984-03f3-409a-af2c-b036fffd97d4" />
